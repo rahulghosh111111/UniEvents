@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Styles 
+  We set a light gray background here so the whole app looks professional 
+  instead of just stark white.
+*/
+body {
+  background-color: #f9fafb; /* gray-50 */
+  color: #111827;            /* gray-900 */
+}
+
+/* Optional: Smooth scrolling for the whole page 
+*/
+html {
+  scroll-behavior: smooth;
+}
