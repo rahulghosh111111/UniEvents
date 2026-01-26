@@ -69,23 +69,23 @@ npm install
 Create a .env file and add:
 
 PORT=3000
-# MONGO_URI=your_mongodb_connection_string
+### MONGO_URI=your_mongodb_connection_string
 
 
 Start the server
 
-# npm start
+### npm start
 
 
 Open in browser
-
+```
  ### uni-events-sigma.vercel.app
-
+```
 📸 Screenshots (Optional)
 
 Add screenshots of the homepage, event creation page, and dashboard here.
 
-🎯 Use Cases
+## 🎯 Use Cases
 
 University event announcements
 
