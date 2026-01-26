@@ -3,7 +3,8 @@
 UniEvents is a university-focused event management platform designed to help students and faculty easily create, discover, and manage campus events. The application centralizes all academic, cultural, and extracurricular events in one place, improving communication and participation across the university.
 
 ---
-
+<img width="1889" height="1077" alt="image" src="https://github.com/user-attachments/assets/329c8357-65bf-471a-9dbc-d3b1938fa4dc" />
+<img width="1888" height="837" alt="Screenshot 2026-01-27 030329" src="https://github.com/user-attachments/assets/d5f09722-c944-47db-97c4-f3102166a085" />
 ## 🚀 Features
 
 - 🔐 User authentication (Students & Admins)
@@ -16,9 +17,6 @@ UniEvents is a university-focused event management platform designed to help stu
 ---
 
 ## 🛠️ Tech Stack
-<img width="1889" height="1077" alt="image" src="https://github.com/user-attachments/assets/329c8357-65bf-471a-9dbc-d3b1938fa4dc" />
-
-
 **Frontend**
 - HTML
 - CSS
