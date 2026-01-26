@@ -57,29 +57,32 @@ git clone https://github.com/rahulghosh111111/UniEvents.git
 ```
 
 Navigate to the project directory
+```
 cd UniEvents
-
+```
 
 Install dependencies
-
+```
 npm install
-
+```
 
 ### Configure environment variables
 Create a .env file and add:
 
 PORT=3000
-### MONGO_URI=your_mongodb_connection_string
-
+```
+ MONGO_URI=your_mongodb_connection_string
+```
 
 Start the server
 
-### npm start
-
+```
+ npm start
+```
 
 Open in browser
 ```
- ### uni-events-sigma.vercel.app
+ uni-events-sigma.vercel.app
 ```
 📸 Screenshots (Optional)
 
