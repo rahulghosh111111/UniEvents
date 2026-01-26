@@ -79,7 +79,7 @@ Start the server
 
 Open in browser
 
-# http://localhost:3000
+ uni-events-sigma.vercel.app
 
 📸 Screenshots (Optional)
 
