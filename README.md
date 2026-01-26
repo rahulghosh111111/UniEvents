@@ -16,6 +16,8 @@ UniEvents is a university-focused event management platform designed to help stu
 ---
 
 ## 🛠️ Tech Stack
+<img width="1889" height="1077" alt="image" src="https://github.com/user-attachments/assets/329c8357-65bf-471a-9dbc-d3b1938fa4dc" />
+
 
 **Frontend**
 - HTML
