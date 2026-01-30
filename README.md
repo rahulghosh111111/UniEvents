@@ -16,10 +16,9 @@ UniEvents is a university-focused event management platform designed to help stu
 
 ## 🛠️ Tech Stack
 **Frontend**
-- HTML
-- CSS
-- JavaScript
-- Bootstrap
+- Next.Js
+- TypeScript
+- TailwindCSS
 
 **Backend**
 - Node.js
